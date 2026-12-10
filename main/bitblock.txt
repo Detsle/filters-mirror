@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: sDYzN4UZGzeGlcOGntBDqQ
-! Version: 202612090732
+! Checksum: q8zYcPj5wrc9jmp9A+aavg
+! Version: 202612101112
 ! Title: RU AdList: BitBlock + Fanboy's General
-! Last modified: 09 Dec 2026 07:32 UTC
+! Last modified: 10 Dec 2026 11:12 UTC
 ! Expires: 2 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -1830,6 +1830,7 @@ bombardir.ru##.online-sharing
 depo.ua#?#.openPost-more:-abp-has(> p > a[href*="facebook.com"])
 depo.ua##.openPost-social
 politikus.ru##.order-first .nav-link
+techora.ru#?#.order-last:-abp-has(> div > [aria-label^="Поделиться"])
 kulturologia.ru##.other-channel
 habinfo.ru,moe-belgorod.ru,moe-kursk.ru,moe-lipetsk.ru,moe-online.ru,moe-tambov.ru,prokuzbass.ru##.other-channels
 2day.kh.ua##.our-soc-network
@@ -2878,7 +2879,7 @@ rg.ru##[aria-label="Наш Telegram"]
 dzen.ru,sportsdzen.ru##[aria-label="Нравится"] ~ [aria-label="Комментарии"] ~ div > button
 mivmeste.info##[aria-label="Панель соцсетей"]
 uznayvse.ru##[aria-label="Поделиться в социальных сетях"]
-2gis.by,2gis.kz,2gis.ru,domclick.ru,kanobu.ru,kommersant.ru,tass.ru,video.sports.ru,wink.ru##[aria-label="Поделиться"]
+2gis.by,2gis.kz,2gis.ru,domclick.ru,kanobu.ru,kommersant.ru,tass.ru,techora.ru,video.sports.ru,wink.ru##[aria-label="Поделиться"]
 rutube.ru##[aria-label="Присоединяйтесь в социальных сетях"]
 afisha.ru##[aria-label="Социальные сети"]
 dzen.ru,sportsdzen.ru##[aria-label] > a[href*=":share?text="]
@@ -6104,6 +6105,8 @@ smotrim.ru##.promo-registration
 klerk.ru##.promoTop-promotion
 metro-cc.ru##.promobanners-middle
 24smi.org##.promocode-logo
+pikabu.ru##.promocodes-menu__categories
+pikabu.ru##.promocodes-menu__trigger
 domru.ru##.promslider
 peers.tv##.pronoslide
 syzran-small.ru,xn----7sbabwosghnf8al4lkj7b.xn--p1ai##.prt > div[class^="clouds"]
@@ -7231,6 +7234,8 @@ www.kinopoisk.ru##div[class^="styles_popularMovie"] > a[href*="/film/"] > div[cl
 www.kinopoisk.ru##div[class^="styles_popupContent_"][aria-label="Коммуникация"]
 www.kinopoisk.ru##div[class^="styles_posterWrapper"] > [class^="styles_overlaySlot"] > div[class^="styles_promoNameplate"]
 www.kinopoisk.ru##div[class^="styles_posterWrapper"] > [class^="styles_overlaySlot"] > span[class^="styles_nameplate"]
+www.kinopoisk.ru##div[class^="styles_promo_"] [class^="styles_actions_"] > button:first-child:not([href])
+www.kinopoisk.ru##div[class^="styles_promo_"] [class^="styles_disclaimer_"]
 www.kinopoisk.ru##div[class^="styles_root__"] > div[style^="min-width:"] ~ div[class^="styles_blockClassName"]
 www.kinopoisk.ru##div[class^="styles_sidebarContainer"] a[href^="https://www.kinopoisk.ru/special/"]
 www.kinopoisk.ru##div[class^="styles_streamingShowcaseBlock_"]
@@ -7373,6 +7378,7 @@ mail.ru##iframe[src*="://limg.imgsmail.ru/informers/vk-slides/mailru."]
 cloud.mail.ru##iframe[src^="https://o2.mail.ru/"] ~ div [data-qa-id="publish"]
 !
 ! - Yandex -
+market.yandex.ru###HeaderDesktop:style(margin-top: 0 !important)
 yandex.by,yandex.kz,yandex.ru,yandex.uz###bk-container
 yandex.by,yandex.kz,yandex.ru,yandex.uz###search-result > [data-fast-name="multiusurveys"]
 yandex.by,yandex.kz,yandex.ru,yandex.uz###yabro-strip-element
@@ -7387,6 +7393,7 @@ yandex.by,yandex.kz,yandex.ru,yandex.uz##.NewYearCursors
 ya.ru,yandex.by,yandex.kz,yandex.ru,yandex.uz##.PreventionFeature
 ya.ru,yandex.by,yandex.kz,yandex.ru,yandex.uz##.RequestMeta
 ya.ru,yandex.by,yandex.kz,yandex.ru,yandex.uz##.RknPrevention
+market.yandex.ru#?#.SerpLayout > [id*="serpLayout"]:-abp-has(> [data-apiary-widget-name] > [data-zone-name="madvIncut"])
 ya.ru,yandex.by,yandex.kz,yandex.ru,yandex.uz##.SplashscreenDefault-DeclineButtonOuter
 ya.ru,yandex.by,yandex.kz,yandex.ru,yandex.uz##.Warning_type_roskomnadzor
 yandex.by,yandex.kz,yandex.ru,yandex.uz##.adv_pos_popup
@@ -7409,12 +7416,14 @@ yandex.by,yandex.kz,yandex.ru,yandex.uz##.internal-stripe
 ya.ru##.link-bro
 yandex.by,yandex.kz,yandex.ru,yandex.uz##.link[href*="homeset.xpi"]
 yandex.by,yandex.kz,yandex.ru,yandex.uz##.link[href^="//home.yandex."]
+market.yandex.ru##.main > noindex:first-of-type
 yandex.by,yandex.kz,yandex.ru,yandex.uz##.map-controls__group > .suggested-user-view
 ya.ru##.market-banner
 yandex.by,yandex.kz,yandex.ru,yandex.uz##.meteum-promo
 dzen.ru##.mg-survey
 ya.ru##.mini-suggest__additional
 ya.ru,yandex.by,yandex.kz,yandex.ru,yandex.uz##.misspell_bottom_yes
+market.yandex.ru##.n-entrypoint-carousel
 ya.ru##.new-year-promo
 dzen.ru##.news-advert-layout-column__app-qrcode
 dzen.ru##.news-sticky__inner > div > div:not([id])
@@ -7461,9 +7470,14 @@ yandex.by,yandex.kz,yandex.ru,yandex.uz##[class*="desk-notif-card"] > a[href*="/
 ya.ru,yandex.by,yandex.kz,yandex.ru,yandex.uz##[class*="header"] > .yaplus
 ya.ru,yandex.by,yandex.kz,yandex.ru,yandex.uz##[class^="alice-fab"]
 dzen.ru##[class^="dzen-desktop--marketing-snackbar"]
+market.yandex.ru##[data-apiary-widget-name*="/RecomMediaAdv"]
+market.yandex.ru##[data-apiary-widget-name*="monetize/"]
+market.yandex.ru##[data-auto="banner-ad-label"]
 yandex.by,yandex.kz,yandex.ru,yandex.uz##[data-bem*="search-select-promo"]
 igromir.yandex.ru##[data-block-type="postBanner"]
+market.yandex.ru##[id="/content/footer/appPromoLoader"]
 ya.ru##a[class*="doodle-link"]
+market.yandex.ru##a[href^="//sovetnik.yandex.ru/"][href*="utm_campaign"]
 afisha.yandex.ru,afisha.yandex.*##.adfox_type_branding
 afisha.yandex.ru,afisha.yandex.*##.sidebar__yabs
 afisha.yandex.ru,afisha.yandex.*##.yabs_type_banners
@@ -7514,6 +7528,15 @@ dzen.ru##div[class^="dzen-desktop--trends-entry-"]
 dzen.ru##div[class^="feed-scrolling-snackbar__container"]
 dzen.ru##div[class^="float-interview__float-"]
 ya.ru##div[class^="search"][class$="_doodle"]
+market.yandex.ru##div[data-apiary-widget-name="@MarketNode/EntryPointPopup"]
+market.yandex.ru##div[data-apiary-widget-name="@marketfront/MediaCarousel"]
+market.yandex.ru##div[data-apiary-widget-name="@marketplace/WebimChat"]
+market.yandex.ru##div[data-apiary-widget-name^="@"][data-apiary-widget-name*="Promo"]:not([data-apiary-widget-name*="Promocode"]):not([data-apiary-widget-name*="PromoCode"])
+market.yandex.ru##div[data-zone-name="Upsale"]
+market.yandex.ru##div[data-zone-name="plusPromo"]
+market.yandex.ru##div[data-zone-name="promoSection"]
+market.yandex.ru##div[data-zone-name="vendorProductLinePromo"]
+market.yandex.ru##div[id$="recommendationRoll"]
 dzen.ru##div[id] > #popup
 dzen.ru#?#div[id] > div[id]:-abp-has(> div[style="visibility: visible;"])
 yandex.by,yandex.kz,yandex.ru,yandex.uz##div[id^="BlogPost"][data-state*="/promo/popup/"]
@@ -7531,23 +7554,6 @@ mail.yandex.ru,mail.yandex.*##div[class*="MobileAppPromo-"]
 mail.yandex.ru,mail.yandex.*##div[class^="Banner-m__root"]
 mail.yandex.ru,mail.yandex.*##div[class^="SpaceInformer-m_"] > a.Orb-Button_view_brand
 ya.ru##main > div > div[data-hydration-id]
-market.yandex.ru,market.yandex.*##.main > noindex:first-of-type
-market.yandex.ru,market.yandex.*##.n-entrypoint-carousel
-market.yandex.ru,market.yandex.*##[data-apiary-widget-name*="/RecomMediaAdv"]
-market.yandex.ru,market.yandex.*##[data-apiary-widget-name*="monetize/"]
-market.yandex.ru,market.yandex.*##[data-auto="banner-ad-label"]
-market.yandex.ru,market.yandex.*##[id="/content/footer/appPromoLoader"]
-market.yandex.ru,market.yandex.*##a[href^="//sovetnik.yandex.ru/"][href*="utm_campaign"]
-market.yandex.ru,market.yandex.*##div[data-apiary-widget-name="@MarketNode/EntryPointPopup"]
-market.yandex.ru,market.yandex.*##div[data-apiary-widget-name="@marketfront/MediaCarousel"]
-market.yandex.ru,market.yandex.*##div[data-apiary-widget-name="@marketplace/WebimChat"]
-market.yandex.ru,market.yandex.*##div[data-apiary-widget-name^="@"][data-apiary-widget-name*="Promo"]:not([data-apiary-widget-name*="Promocode"]):not([data-apiary-widget-name*="PromoCode"])
-market.yandex.ru,market.yandex.*##div[data-zone-name="Upsale"]
-market.yandex.ru,market.yandex.*##div[data-zone-name="plusPromo"]
-market.yandex.ru,market.yandex.*##div[data-zone-name="promoSection"]
-market.yandex.ru,market.yandex.*##div[data-zone-name="vendorProductLinePromo"]
-market.yandex.ru,market.yandex.*##div[id$="recommendationRoll"]
-market.yandex.ru,market.yandex.*#?#.SerpLayout > [id*="serpLayout"]:-abp-has(> [data-apiary-widget-name] > [data-zone-name="madvIncut"])
 meteum.ai,yandex.ru,yandex.*##div[class*="AppPromo"][class*="_container_"]
 meteum.ai,yandex.ru,yandex.*##footer > [class^="AppFooterLinks_links_"] > div:last-child
 metrika.yandex.ru,metrika.yandex.*##body > .metrika-app
@@ -7756,7 +7762,10 @@ tass.ru##div[class^="DesktopLayout_sticky_in_column_"]
 !
 ! косметические правила и скриплеты
 ! news
+techora.ru##+js(abort-on-stack-trace, HTMLVideoElement.prototype.play, playAutomatic)
+www.kinopoisk.ru##+js(prevent-addEventListener, /canplay|loadeddata|playing|timeupdate/, '', elements, [disableremoteplayback])
 defence-ua.com##+js(remove-node-text, script, "Shadow)
+techora.ru##+js(set-constant, HTMLVideoElement.prototype.muted, {})
 profinance.ru##.andromeda-crown
 profinance.ru##.andromeda-spread:style(all: inherit !important)
 sports.ru#?#.aside-news-list__item:-abp-has(> [href^="https://conxkq.s.gy/"])
@@ -7767,7 +7776,10 @@ byxatab.org##.ggkod-side-topup
 cinemator.top,pb.wtf,pirat.one,piratbit.fun,piratbit.icu,piratbit.org,piratbit.top##.l-content > div > a[target="_blank"] > img
 defence-ua.com##.mdtextad
 profinance.ru##.page-shell:style(padding-top: 0 !important)
+techora.ru##[aria-label="Установить приложение"]
 profinance.ru##[aria-label^="Реклама"]
+techora.ru##[data-feed-autoplay-video] > [aria-label*="звук"]
+techora.ru##[data-house-slot]
 sports.ru##article.material-list__item[data-link^="https://conxkq.s.gy/"]
 sb,zip##body[class^="has-brand"][class*=" active-brand"][class*="fixed-header"] > [id$="er"]:nth-child(-n+3):style(width: unset !important)
 sb,zip##body[class^="has-brand"][class*=" active-brand"][class*="fixed-header"]:style(padding-top: 0 !important; background-color: inherit !important)
@@ -7775,7 +7787,10 @@ sb,zip##body[class^="has-brand"][class*=" active-brand"][class*="fixed-header"]:
 mydash.ru#?#div[class*="lot_"]:-abp-has(> article > [class*="_adMarker_"])
 vk.com,vk.ru#?#div[class]:not([id]) > [role="feed"] > article:-abp-has(> [data-post-id] a[rel]:-abp-contains(vk.cc/))
 vk.com,vk.ru#?#div[class]:not([id]) > [role="feed"] > article:-abp-has(> [data-post-id] div:nth-child(2) > div + div > div span[data-role])
+promokod.pikabu.ru##div[class^="_banner_"]
+sportsdzen.ru##div[class^="news-"][class*="_banner"]
 anti-malware.ru##div[class^="searchbar"][style^="background-color:"]
+www.kinopoisk.ru##div[class^="styles_"][class*="opBanner"]
 livacha.com##div[id^="adv-"]
 mail.yandex.*##[id^="js-mail-"][id$="-content-header"] > div ~ div:not([data-testid]):style(min-height: 0 !important; margin-top: unset !important)
 mail.yandex.*##div[class^="PageLayout-m__body-"] [data-testid="layout-main"] ~ div:not(:empty):style(display: none !important)
@@ -7785,11 +7800,12 @@ sosalkino.guru,sosalkino.*##.jvpn-banner
 ! news
 $removeparam=ref2,domain=sports.ru
 /^https?://(?:www\.)?u-news\.com\.ua/[0-9a-f]{10}\.js\?[0-9]\.[0-9]+$/$script
-/ss3v4kivl3uk?$third-party,xmlhttprequest
+/xho3nc4h9ua?$third-party,xmlhttprequest
 ||adlook.online^$third-party
 ||digitalcaramel.com^$third-party
 ||profinance.ru/aspnet/ads/
 ||profinance.ru/aspnet/assets/andromeda/
+||techora.ru/api/display/offer?
 !
 ! - Филиал Adblock Warning Removal List ---------------------------------------
 ! Сюда попадают аккуратно оформленные и не выбивающиеся из общего оформления
