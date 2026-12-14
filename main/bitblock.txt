@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: +1y9bKjqhhefSP0ZbRQaQw
-! Version: 202612130952
+! Checksum: 70F8P2CkHQ5J+N7jfLRitw
+! Version: 202612141032
 ! Title: RU AdList: BitBlock + Fanboy's General
-! Last modified: 13 Dec 2026 09:52 UTC
+! Last modified: 14 Dec 2026 10:32 UTC
 ! Expires: 2 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -770,7 +770,7 @@ beauty.ua##.article-instagram
 mtt.ru##.article-layout__share
 pogliad.ua##.article-left-button-share
 wtftime.ru##.article-like-mobile
-snob.ru##.article-links-block__tg
+snob.ru##.article-links-block
 euro-football.ru##.article-meta__share-title
 novayagazeta.ru##.article-recommendations-block + div:last-child
 sobesednik.ru##.article-section > article ~ div > .row > .text-left > .d-none
@@ -4413,6 +4413,7 @@ _app_promo$domain=7themes.su|wallscloud.net
 ||club-nobles.ru/players/
 ||commento.pravda.com.*/comentario.js
 ||comments.ua^*/ukrnet_kinoafisha.php
+||comss.ru/js/comss-header-snow.js
 ||comx.life/templates/Default/images/app.png
 ||console.cloud.google.com^*/emergencies
 ||cont.ws/ajax/promo.php
@@ -5089,6 +5090,7 @@ twitch.tv###twilight-sticky-footer-root
 anti-malware.ru###unisender-subscribe-form
 korsars.pro###upbutton
 gdebenz.ru###upd-banner
+pravda.com.ua###upq-host
 24tv.ua,football24.ua,zaxid.net###user-vote-trigger
 moscatalogue.net###user_disclaimer
 zismo.biz###vk_popup_popup
@@ -5721,7 +5723,7 @@ sil.media##.header-help-container
 radojuva.com.ua##.header-image-container
 besplatnyeprogrammy.net##.header-inner > .pull-right
 hi-tech.ua##.header-login
-meestposhta.com.ua##.header-promo
+meestposhta.com.ua,sport.ua##.header-promo
 hdrezka.pl##.header-subscr-btn
 officelife.media##.header-top__subs
 stopcor.org##.headerMobileMenu_donate
@@ -6192,6 +6194,7 @@ sport-express.net,sport-express.ru##.se-footer-icons__youtube
 sport-express.net,sport-express.ru##.se-footer-mailing
 car.ru##.search-example
 lk.rt.ru##.season_theme_after_mobile
+epravda.com.ua##.section_mailing
 pravda.com.ua#?#.section_news_list_wrapper > .article_news_list:-abp-has(> .section_ranok)
 pravda.com.ua##.section_ranok
 flashscore.com.ua,flashscore.ua,flashscorekz.com,livescore.in##.selfPromo__box--apps
@@ -6221,6 +6224,7 @@ pikabu.ru##.sidebar-block-links__footer
 pikabu.ru##.sidebar-block-links__group ~ .sidebar-block-links__group
 rempc.by##.sidebar-block.banner
 pikabu.ru##.sidebar-block_no-padding
+pikabu.ru##.sidebar-game
 raenza.ru#?#.sidebar-island:-abp-has(> .heading-primary:-abp-contains(реклама))
 vc.ru##.sidebar-plus-ai-promo
 podillyanews.com##.sidebar-weather
@@ -6757,6 +6761,7 @@ pikabu.ru##article:not([data-author-name="PikabuGames"]) ~ article[data-author-n
 livejournal.com##article[class*="entryunit--feedpromo"]
 rambler.ru#?#article[id][class] > div:first-child > div:first-child + div > div:only-child > div:first-child + div:last-child:-abp-has(> div > div:empty)
 livejournal.com##article[id^="b-friendstimes-item-ad-"]
+pikabu.ru#?#aside > .sidebar-block:-abp-has(.sidebar-game)
 100pdf.club##aside > .widget_search ~ .widget_text
 app2top.ru##aside > [class^="vacancies"]
 zarlit.com##aside > nav ~ div
@@ -7770,7 +7775,9 @@ vk.com,vk.ru#?##spa_layout_content > div[style*="--vkui--z_index_popout"]:-abp-h
 www.kinopoisk.ru##+js(prevent-addEventListener, /canplay|loadeddata|playing|timeupdate/, '', elements, video[x-webkit-airplay])
 knigavuhe.org##+js(remove-node-text, script, "Shadow)
 knigavuhe.org##.-recreativ
+snob.ru##.article__content__bottom-ad
 comss.ru##.comss-antigravity-snow:style(max-width: 100% !important)
+snob.ru##.in-content-ad-slot
 hibiny.ru##.lenta_pca
 gamegpu.com##.vendor-banner-container
 2gis.*##+js(set-local-storage-item, onboarding_shown_aiAgentOnboarding, true)
