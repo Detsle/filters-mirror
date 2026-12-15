@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: 70F8P2CkHQ5J+N7jfLRitw
-! Version: 202612141032
+! Checksum: D7yF7Yogg7uIw1MOZ6tUVw
+! Version: 202612151641
 ! Title: RU AdList: BitBlock + Fanboy's General
-! Last modified: 14 Dec 2026 10:32 UTC
+! Last modified: 15 Dec 2026 16:41 UTC
 ! Expires: 2 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -2590,6 +2590,7 @@ anifap.com,anifap.xyz,proglib.io##.telegram-btn
 km.ru,kniga-online.com##.telegram-button
 informburo.kz##.telegram-card
 online-knigi.com##.telegram-chanel
+wifigid.ru##.telegram-channel
 1kr.ua##.telegram-chat
 new-magazine.ru##.telegram-feed
 2ip.io##.telegram-float-banner
@@ -2723,7 +2724,6 @@ mobile-review.com##.upper__social > a[href^="http"]:not([href*="mobile-review.co
 prk.city##.uptolike-div
 ivi.ru##.userButtons__item_share
 partnerkin.com##.vac_telegram
-varlamov.ru##.varlamovSocials
 tribuna.kr.ua##.vc_align_left
 moika78.ru#?#.vc_row_inner:-abp-has(> .vc_column_inner > div > .wpb_wrapper .addtoany_list)
 vashdosug.ru##.vd-header__share > [class]
@@ -5356,7 +5356,6 @@ ixbt.com##.block__recommend
 relizua.com##.block_cont > noindex
 texterra.ru##.blog-popup-block
 mirtesen.ru##.blog-post__subscribe
-varlamov.ru##.blog__footer_wrap:first-child
 bookmate.com##.bm-document-meta-apps
 bookmate.com##.bm-document-readers
 habr.com##.bmenu_inner
@@ -6504,6 +6503,7 @@ zaruba.fun##.widget_text
 culturemeter.od.ua#?#.widget_text:-abp-has(> .textwidget > #SinoptikInformer)
 orbit-games.com#?#.widget_text:-abp-has(> div > p > a[href*="patreon.com/"])
 provladimir.ru##.widget_youtube-widget
+wifigid.ru##.wifigid-test-block
 armeniasputnik.am,sputnik-abkhazia.info,sputnik-abkhazia.ru,sputnik-georgia.com,sputnik-georgia.ru,sputnik-news.ee,sputnik-ossetia.com,sputnik-ossetia.ru,sputnik-tj.com,sputnik.az,sputnik.by,sputnik.kg,sputnik.kz,sputnik.md,sputniknews-uz.com,sputniknews.cn,sputniknews.com,sputniknews.gr##.window-push
 drinks.ua##.window_age-wrap
 federal.tv##.windows-app-promo-wrapper
@@ -7768,36 +7768,35 @@ tass.ru##div[class^="DesktopLayout_sticky_in_column_"]
 !
 ! косметические правила и скриплеты
 ! news
-mult-fan.tv###RKN
-russianfood.com###bigBanner
-www.kinopoisk.ru###modal-container > [class*="styles_root_"] ~ div:not([class^="styles_modal_"]):not([class^="styles_overlay_"]):not([class^="styles_touch"]):not([class^="styles_closeArea"])
-vk.com,vk.ru#?##spa_layout_content > div[style*="--vkui--z_index_popout"]:-abp-has(h2 > span + span + span + span)
-www.kinopoisk.ru##+js(prevent-addEventListener, /canplay|loadeddata|playing|timeupdate/, '', elements, video[x-webkit-airplay])
-knigavuhe.org##+js(remove-node-text, script, "Shadow)
-knigavuhe.org##.-recreativ
-snob.ru##.article__content__bottom-ad
-comss.ru##.comss-antigravity-snow:style(max-width: 100% !important)
-snob.ru##.in-content-ad-slot
-hibiny.ru##.lenta_pca
-gamegpu.com##.vendor-banner-container
-2gis.*##+js(set-local-storage-item, onboarding_shown_aiAgentOnboarding, true)
-russianfood.com##img[src*="/images/blg."]
-ya.*,yandex.*##.SerpListFeature > [class*="SerpFeature"] ~ :not([class*="SerpFeature"]):style(display: none !important)
-ya.ru,yandex.ru,yandex.*##.AdvSnippetFeature
-ya.ru,yandex.ru,yandex.*##.DirectFeature
-ya.ru,yandex.ru,yandex.*##.Skeleton_type_ad_search
+vk.com,vk.ru#?##spa_layout_content > div[style*="--vkui--z_index_popout"]:-abp-has(h2 ~ span > span + span + span)
+varlamov.me##.bnr
+livejournal.com##.rb-post__after-banner
+livejournal.com##.rb-post__aside-banner
+ya.ru##.rythm-feed-ssr
+varlamov.me##.varlamovBanner
+livejournal.com##div[class$="_banner"]
+livejournal.com##div[class*="_ad "]:style(min-height: 0 !important)
+livejournal.com##div[class*="_ad "][class$="_ad"]
+livejournal.com##div[class*="_ad "][class*="vertical"]
+livejournal.com##div[class*="_billboard"]
+livejournal.com##div[data-ad-anchor]
+livejournal.com##div[style^="--ad-groove"]
+yummy-ani.me,yummyani.me##img[src^="/assets/AdBlock"]
+!
+! livejournal.com soc
+livejournal.com##.aentry-interaction-bar__share
+livejournal.com##.rb-footer__social
+livejournal.com##[aria-label="Поделиться"]
+! livejournal.com an
+livejournal.com##.rb-notices
+livejournal.com##[aria-label="Уведомление об использовании cookie"]
 !
 ! сетевые правила
 ! news
-$removeparam=ref,domain=russianfood.com
-$removeparam=token,domain=russianfood.com
-/akod0p?$third-party,xmlhttprequest
-||cdn.nemedia.codes/js/player/*/main.js
-||hibiny.ru/js/adfox_
-||hibiny.ru/js/scripts_floorad.js
-||russianfood.com/*/ad_banner_
-||russianfood.com/images/blg.
-||russianfood.com/rt/rt_all.js
+/assets/AdBlock$domain=yummy-ani.me|yummyani.me
+/papk1bctlkst?$third-party,xmlhttprequest
+/plugins/kinobalancer/assets/front/*/otvetai$media,~third-party
+@@||t-static.ru/*/Sharer.js$script,domain=t-j.ru
 !
 ! - Филиал Adblock Warning Removal List ---------------------------------------
 ! Сюда попадают аккуратно оформленные и не выбивающиеся из общего оформления
@@ -8962,7 +8961,6 @@ mobi24.net#@#a[href^="https://www.mobi24.net/"]
 /shareit.js
 /shareon.iife.js
 /shareon.min.css
-/sharer.js
 /sharethis-buttons.js
 /sharethis.js
 /shareThisIcons.png
@@ -19178,7 +19176,6 @@ playswellwithbutter.com#@#a[href^="https://www.pinterest.com/pin/create/button/"
 @@||iconspedia.com/icon/$image,~third-party
 @@||inscience.news/svc/getscript.aspx$script,~third-party
 @@||instagram.com/p/$subdocument,third-party
-@@||jsdelivr.net/npm/sharer.js
 @@||kinogoo.cc/engine/classes/min/index.php$~third-party,xmlhttprequest
 @@||livesicilia.it/wp-content/plugins/digistream/digiplayer/js/videojs-share.min.js?$script,~third-party
 @@||login.kataweb.it^*/sprite-social.png
@@ -19294,6 +19291,7 @@ playswellwithbutter.com#@#a[href^="https://www.pinterest.com/pin/create/button/"
 /no-right-click-images.js
 /no-right-click.js
 /norightclick.js
+/plugins/right-click-disable-orignal/*
 /plugins/rightclick/*
 /t42-content-protector/js/protector.min.js
 ! Anti-Snow effects
