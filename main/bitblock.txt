@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: /63E629eG3jiVk6wq6pCYQ
-! Version: 202612161003
+! Checksum: wip+zsTXyTvj+vgtLb9khw
+! Version: 202612170311
 ! Title: RU AdList: BitBlock + Fanboy's General
-! Last modified: 16 Dec 2026 10:03 UTC
+! Last modified: 17 Dec 2026 03:11 UTC
 ! Expires: 2 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -7770,11 +7770,14 @@ tass.ru##div[class^="DesktopLayout_sticky_in_column_"]
 ! косметические правила и скриплеты
 ! news
 vk.com,vk.ru#?##spa_layout_content > div[style*="--vkui--z_index_popout"]:-abp-has(h2 ~ span > span + span + span)
+rbc.ru##+js(set-attr, .sidebar a.info-block-title[href*="?from="], target, true)
 varlamov.me##.bnr
+livejournal.com##.layout__rail
 livejournal.com##.rb-post__after-banner
 livejournal.com##.rb-post__aside-banner
 ya.ru##.rythm-feed-ssr
 varlamov.me##.varlamovBanner
+sovsport.ru##a[class*="_btn"][target="_blank"][style*="--button-bg:"]
 amd.online##body > .amd-cards-modal-overlay
 livejournal.com##div[class$="_banner"]
 livejournal.com##div[class*="_ad "]:style(min-height: 0 !important)
@@ -7784,6 +7787,7 @@ livejournal.com##div[class*="_billboard"]
 livejournal.com##div[data-ad-anchor]
 livejournal.com##div[style^="--ad-groove"]
 yummy-ani.me,yummyani.me##img[src^="/assets/AdBlock"]
+rbc.ru##video:remove-attr(autoplay)
 !
 ! livejournal.com soc
 livejournal.com##.aentry-interaction-bar__share
