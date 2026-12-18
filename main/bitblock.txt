@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: wip+zsTXyTvj+vgtLb9khw
-! Version: 202612170311
+! Checksum: 2woa25Vt/+hIoBSn6EZBqw
+! Version: 202612180212
 ! Title: RU AdList: BitBlock + Fanboy's General
-! Last modified: 17 Dec 2026 03:11 UTC
+! Last modified: 18 Dec 2026 02:12 UTC
 ! Expires: 2 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -894,6 +894,7 @@ gazeta.press,gazeta.ru##.b_header-social
 actualcomment.ru##.b_top__sitename_socnet
 russianfood.com##.banner
 reporter.ua##.banner > a[href^="https://t.me/"]
+absatz.media##.banner--social
 vgoru.org##.banner--telegram
 unian.info,unian.net,unian.ua##.banner-fb
 moe-belgorod.ru,moe-kursk.ru,moe-lipetsk.ru,moe-online.ru,moe-tambov.ru##.banner-lip-tg
@@ -4382,6 +4383,7 @@ _app_promo$domain=7themes.su|wallscloud.net
 ||asus.com^*/banner/
 ||aum.news/themes/default/inc/t3-assets/
 ||auth-ac.vkplay.ru/api/*/autologin/
+||auth.rambler.ru/sdk/autologin.js
 ||author.today/api/*/placements
 ||auto.mail.ru^*/typescript/block-audio-desktop.js
 ||auto.ru/-/ajax/desktop/getPromoPopup/
@@ -7776,7 +7778,11 @@ livejournal.com##.layout__rail
 livejournal.com##.rb-post__after-banner
 livejournal.com##.rb-post__aside-banner
 ya.ru##.rythm-feed-ssr
+knigavuhe.org##.type_recreativ
 varlamov.me##.varlamovBanner
+sovsport.ru##[aria-label="Бонусы и фрибеты"]
+sovsport.ru##[aria-labelledby*="betting"]
+sovsport.ru##[data-bookmakers-rating]
 sovsport.ru##a[class*="_btn"][target="_blank"][style*="--button-bg:"]
 amd.online##body > .amd-cards-modal-overlay
 livejournal.com##div[class$="_banner"]
@@ -7784,6 +7790,7 @@ livejournal.com##div[class*="_ad "]:style(min-height: 0 !important)
 livejournal.com##div[class*="_ad "][class$="_ad"]
 livejournal.com##div[class*="_ad "][class*="vertical"]
 livejournal.com##div[class*="_billboard"]
+sovsport.ru##div[class*="_mainPageContainer"] div[class*="_colLeft"] > [data-bookmakers-rating] ~ section
 livejournal.com##div[data-ad-anchor]
 livejournal.com##div[style^="--ad-groove"]
 yummy-ani.me,yummyani.me##img[src^="/assets/AdBlock"]
@@ -19143,6 +19150,7 @@ advocate.com,comicsands.com#@#.sticky-share
 tmstor.es#@#.top_social
 swingliteracy.com#@#.tve_social_items
 nothiefsallowed.com#@#.twitter-timeline
+m.bilibili.com#@#.video-share
 google.com#@#SHARE-BUTTON
 geki-cine.jp,heiwa-9inday.jp,hypnosismic-anime.com,idolmaster-official.jp,mamodan-plus.clony.co.jp,monsterhunternow.belugacpn.jp,ranking.sanrio.co.jp,ufret.jp#@#a[href^="https://twitter.com/intent/tweet?"]
 petsmart.com,ranking.sanrio.co.jp#@#a[href^="https://www.facebook.com/sharer/sharer.php"]
