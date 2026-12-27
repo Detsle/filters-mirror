@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: 9s5lC9qlJpL52KiZPTjyTQ
-! Version: 202612260252
+! Checksum: CcTGrR79whe8DxEZHBT0NQ
+! Version: 202612270222
 ! Title: RU AdList: BitBlock + Fanboy's General
-! Last modified: 26 Dec 2026 02:52 UTC
+! Last modified: 27 Dec 2026 02:22 UTC
 ! Expires: 2 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -2873,6 +2873,7 @@ dracon-zet.ru#?#[align="center"]:-abp-has(> div[align="center"] > .ya-share2)
 dp.ua##[alt="telegram banner"]
 lelang.su##[alt="Поделись с друзьями"]
 e5450.com##[alt="Пссс, парень..."]
+24tv.ua#?#[app-contact-field]:-abp-has(> [app-social-links])
 xsport.ua##[aria-label*="social link"]
 garant.ru##[aria-label*="ГАРАНТ в "]
 kiev24.ua,kyiv24.com##[aria-label="Facebook"]
@@ -2896,9 +2897,11 @@ dzen.ru,sportsdzen.ru##[aria-label] > a[href*=":share?text="]
 limehd.tv##[aria-label^="social-"]
 24tv.ua##[aria-label^="Под"][aria-label$="ся"]
 mos.ru##[aria-label^="Поделиться ссылкой"]
+segodnya.co.il##[aria-labelledby*="-subscribe-"]
 bbc.com#?#[aria-labelledby^="normal-collection-"]:-abp-has(> h2:-abp-contains(Мы в соцсетях))
 bbc.com##[aria-labelledby^="social-links-"]
 116.ru,14.ru,161.ru,164.ru,173.ru,178.ru,26.ru,29.ru,35.ru,43.ru,45.ru,48.ru,51.ru,53.ru,56.ru,59.ru,60.ru,63.ru,68.ru,71.ru,72.ru,74.ru,76.ru,86.ru,89.ru,93.ru,chita.ru,e1.ru,ircity.ru,izh1.ru,mgorsk.ru,msk1.ru,ngs.ru,ngs22.ru,ngs24.ru,ngs42.ru,ngs55.ru,ngs70.ru,nn.ru,sochi1.ru,sterlitamak1.ru,tolyatty.ru,ufa1.ru,v1.ru,vladivostok1.ru,voronezh1.ru,ya62.ru#?#[btnsize]:-abp-has([data-test^="btn-share"])
+segodnya.co.il##[class$="-subscribe"]
 versii.if.ua##[class$="_social"]
 7days.ru##[class$="button-social-box"]
 football.by##[class*=" fa-"]
@@ -2966,6 +2969,7 @@ kufar.by##[data-name^="share-button"]
 stopgame.ru##[data-plugins="share"]
 esports.ru##[data-popup-id="popup-share"]
 sheensay.ru##[data-pr^="Поделиться"]
+segodnya.co.il##[data-promo="channel"]
 rutube.sport##[data-qa-selector="share-button"]
 yoomoney.ru##[data-qa="social-icons"]
 livejournal.com##[data-rd-type="rd-post-view-social"]
@@ -3243,6 +3247,8 @@ paparazzi.ru#?#div[align="center"]:-abp-has(> .ya-share2)
 teenslang.su#?#div[align="center"]:-abp-has(> a[href*="://t.me/"])
 sport24.ru##div[aria-expanded="false"] > span
 sport24.ru##div[aria-expanded="false"] > span + svg
+segodnya.co.il##div[class$="-chan"]
+segodnya.co.il##div[class$="-share"]
 ictv.ua##div[class$="menu-support-social"]
 rublacklist.net##div[class$="right_social_links_item"] > a[href][target="_blank"]
 the-village.ru##div[class*="-ShareBlock-"]
@@ -5403,7 +5409,6 @@ nashaniva.com##.button-donate
 odessa-life.od.ua##.buttonizer
 today.ua##.buttons-block
 kinorium.com##.bwannners-left-box
-pornolab.biz,pornolab.cc,pornolab.lib,pornolab.net##.bypass-alert
 focus.ua##.c-banner__support
 allboxing.ru##.c-box-toppest
 computeruniverse.net##.c-consentLayer
@@ -6539,6 +6544,7 @@ livesport.ru##.zz_cars_twin
 0calc.es,0calc.fr,0calc.in,0calc.ru,0rechner.de,nu.nl,web2.0calc.com,web2.0calc.ru##[action="/cookieconsent"]
 mbclub.ru##[alt="Клубный сервис"]
 lelang.su##[alt="Пожертвовать"]
+24tv.ua##[app-app-links]
 24tv.ua##[app-google-source-button]
 uakino.best##[aria-label*="Android"][aria-label*="Smart TV"]
 fosshub.com##[aria-label="Advertisement"]
@@ -6776,6 +6782,7 @@ kino-teatr.ua##aside a[href^="https://play.google.com/"]
 vcrti.com.ua##aside#gkSidebar
 vedomosti.ru##aside.article__sidebar
 disgustingmen.com##aside.widget
+segodnya.co.il##aside[class$="-readnext"]
 ua.news##aside[class^="promo"]
 bryansknovosti.ru,novozybkov.su##aside[data-alias^="Слева"] a > img[src*="/Подписка-"]
 epochtimes.com.ua##aside[style*="border-top: 1px solid #ccc; border-bottom: 1px solid #ccc;"]
@@ -6839,6 +6846,7 @@ fontanka.ru#?#div:-abp-has(> div > [href^="https://news.google.com/publications/
 ampercar.com#?#div:-abp-has(> em > a[href^="https://news.google.com/publications/"])
 tvrain.tv##div[app-widget="usersection"]
 deepl.com##div[aria-describedby="callout-subtitle-chromeExtensionPromo"]
+segodnya.co.il##div[class$="-google"]
 ren.tv##div[class*=" InformationBlockBtm_"]
 znanija.com##div[class*=" Tooltip-module__brn-tooltip-box--"][class*="-start-arrow-only--"]
 ren.tv##div[class*=" customButtonsWrapper_"]
@@ -7108,6 +7116,7 @@ benzin-price.ru##p:first-child + p > table[align="center"]
 pikabu.*##.snowflakes-container {remove:true;}
 pimpletv.ru,pimpletv.*##.articles_i
 pimpletv.ru,pimpletv.*,tribun.com.ua,ukrlib.com.ua##.support
+pornolab.net,pornolab.*##.bypass-alert
 thebell.io##privacy-consent-widget
 rozetka.com.ua##rz-top-page-banner
 hardwareluxx.ru##section > aside ~ aside:nth-child(-n+4)
@@ -7265,8 +7274,8 @@ rutr.life,rutracker.lib,rutracker.net,rutracker.org###topic_main > [id^="post_"]
 rutr.life,rutracker.lib,rutracker.net,rutracker.org##.ali-promocode
 rutr.life,rutracker.lib,rutracker.net,rutracker.org##.post_body > .clear + .post-align > span > span > a[href="viewtopic.php?t=5989204"]
 rutr.life,rutracker.lib,rutracker.net,rutracker.org#?#.post_body > .clear + .post-align:-abp-has(> span > span > a[href="viewtopic.php?t=5989204"])
-pornolab.biz,pornolab.cc,pornolab.lib,pornolab.net,rutr.life,rutracker.lib,rutracker.net,rutracker.org##.top-alert
 rutr.life,rutracker.lib,rutracker.net,rutracker.org##[class^="internal-promo-"]
+pornolab.net,pornolab.*,rutr.life,rutracker.lib,rutracker.net,rutracker.org##.top-alert
 !
 ! - Mail.ru -------------------------------------------------------------------
 mail.ru###grid .promo-news
@@ -7772,17 +7781,23 @@ tass.ru##div[class^="DesktopLayout_sticky_in_column_"]
 !
 ! косметические правила и скриплеты
 ! news
+appstorrent.ru###GroupButton > div > a[target="_blank"]
+appstorrent.ru###OlderVersions > div > a[target="_blank"]
 vk.ru#?##spa_layout_content > div[style*="--vkui--z_index_popout"]:-abp-has(h2 ~ span > span + span)
 lenta.news,lenta.ru##._branded
 tvzavr.ru##.ablock-container
 kinoafisha.info##.bottomVideoSlot
-appstorrent.ru##.info-sheet-row
 sports.ru##.match-card-broadcast-button__logo[alt="KINOPOISK"]
+uaserials.com##.noads-btn
 kosht.media##.rek
+segodnya.co.il##[aria-label^="Реклама"]
 mt.today##a[href*="wildberries.ru/"]:style(pointer-events: none !important; text-decoration: none !important; color: inherit !important)
 appstorrent.ru##article > .right > div > a[target="_blank"]
 rutube.ru##div[class*="home-promo-animation-module_"]
 lenta.news,lenta.ru##div[class*="magnit-widget"]
+24tv.ua##html.cdk-global-scrollblock .cdk-overlay-container
+24tv.ua##html.cdk-global-scrollblock:style(overflow: auto !important)
+pornolab.net,pornolab.*##.vsexshop-banner
 wildberries.ru,wildberries.*##div[class*="-bnr"]
 !
 ! сетевые правила
@@ -7792,6 +7807,7 @@ wildberries.ru,wildberries.*##div[class*="-bnr"]
 ||github.com^$document,removeparam=email_token
 ||github.com^$document,removeparam=notification_id
 ||tailvpn.app^$popup,domain=~appstorrent.ru.recidiv
+||ya.*/adfox/$third-party
 !
 ! - Филиал Adblock Warning Removal List ---------------------------------------
 ! Сюда попадают аккуратно оформленные и не выбивающиеся из общего оформления
